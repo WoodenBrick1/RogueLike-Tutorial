@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bxynfr6gm782"]
+
+[ext_resource type="Script" uid="uid://2vfyr47in3x0" path="res://scenes/main/game/Game.cs" id="1_ec08u"]
+[ext_resource type="Texture2D" uid="uid://c0jmp5qlbhp3f" path="res://assets/spritesheets/units_spritesheet.png" id="2_3b4uh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yuwwr"]
+atlas = ExtResource("2_3b4uh")
+region = Rect2(0, 0, 16, 16)
+
+[node name="Game" type="Node" unique_id=149120337 node_paths=PackedStringArray("player")]
+script = ExtResource("1_ec08u")
+player = NodePath("Player")
+
+[node name="Player" type="Sprite2D" parent="." unique_id=959107862]
+texture = SubResource("AtlasTexture_yuwwr")
+centered = false
