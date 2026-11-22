@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cawfa2rvmod5y"]
+
+[ext_resource type="Script" uid="uid://d32gcmhmyiyvv" path="res://scenes/globals/SaveLoadManager.cs" id="1_hmgxa"]
+
+[node name="Save Load Manager" type="Node" unique_id=1228832039]
+script = ExtResource("1_hmgxa")
