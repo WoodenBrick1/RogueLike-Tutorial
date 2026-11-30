@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dvdrofue3lcy6"]
 
-[ext_resource type="Script" uid="uid://dklw7xduunbbk" path="res://scenes/handlers/EventHandler.cs" id="1_88itl"]
+[ext_resource type="Script" uid="uid://dklw7xduunbbk" path="res://scenes/handlers/event_handler/EventHandler.cs" id="1_88itl"]
 
 [node name="Event Handler" type="Node" unique_id=1092679790]
 script = ExtResource("1_88itl")

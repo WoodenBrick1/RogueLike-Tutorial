@@ -36,9 +36,9 @@ folder_colors={
 "res://assets/": "yellow",
 "res://resources/": "green",
 "res://scenes/": "red",
-"res://scenes/actions/": "blue",
-"res://scenes/utils/": "blue",
-"res://scripts/": "blue"
+"res://scripts/": "blue",
+"res://scripts/actions/": "blue",
+"res://scripts/utils/": "blue"
 }
 
 [gui]

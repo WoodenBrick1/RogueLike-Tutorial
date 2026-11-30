@@ -1,18 +1,13 @@
 [gd_scene format=3 uid="uid://bxynfr6gm782"]
 
-[ext_resource type="Script" uid="uid://2vfyr47in3x0" path="res://scenes/main/game/Game.cs" id="1_ec08u"]
-[ext_resource type="Texture2D" uid="uid://c0jmp5qlbhp3f" path="res://assets/spritesheets/units_spritesheet.png" id="2_3b4uh"]
-[ext_resource type="PackedScene" uid="uid://dvdrofue3lcy6" path="res://scenes/handlers/event_handler.tscn" id="3_1tbvs"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_yuwwr"]
-atlas = ExtResource("2_3b4uh")
-region = Rect2(0, 0, 16, 16)
+[ext_resource type="Script" uid="uid://2vfyr47in3x0" path="res://scenes/main/game/Game.cs" id="1_6uqbu"]
+[ext_resource type="Resource" uid="uid://bqhetom11tr0v" path="res://resources/Entities/EntityDefinitionPlayer.tres" id="2_1tbvs"]
+[ext_resource type="PackedScene" uid="uid://dvdrofue3lcy6" path="res://scenes/handlers/event_handler/event_handler.tscn" id="3_lpruk"]
 
 [node name="Game" type="Node" unique_id=149120337]
-script = ExtResource("1_ec08u")
+script = ExtResource("1_6uqbu")
+playerDefinition = ExtResource("2_1tbvs")
 
-[node name="Player" type="Sprite2D" parent="." unique_id=959107862]
-texture = SubResource("AtlasTexture_yuwwr")
-centered = false
+[node name="Event Handler" parent="." unique_id=1092679790 instance=ExtResource("3_lpruk")]
 
-[node name="Event Handler" parent="." unique_id=1092679790 instance=ExtResource("3_1tbvs")]
+[node name="Entities" type="Node" parent="." unique_id=666522499]
